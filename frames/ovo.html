@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Play OvO</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="canonical" href="https://veck-io.github.io/app-ovo.html">
+    <style>body,html{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:#000;}</style>
+</head>
+<body>
+    <script>
+        window.addEventListener('DOMContentLoaded', function() {
+            var targetHost = 'https://ovo.ubg235.com';
+            var reqPath = '/';
+            var iframeEl = document.createElement('iframe');
+            iframeEl.style.cssText = 'width:100%;height:100%;border:none;';
+            iframeEl.setAttribute('allowfullscreen', 'true');
+            iframeEl.setAttribute('scrolling', 'no');
+            iframeEl.src = targetHost + reqPath;
+            document.body.appendChild(iframeEl);
+        });
+    </script>
+</body>
+</html>

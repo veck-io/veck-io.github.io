@@ -1,32 +1,6 @@
+# Updated automatically
 google.com, pub-7305083056611385, DIRECT, f08c47fec0942fa0
-# validation-key: 2b53c88930-main-layout-item-45
+rubiconproject.com, 463525, DIRECT
+pubmatic.com, 619745, DIRECT
 
-# validation-key: cdbaf048cd-page-block-group-49
-# validation-key: 6648e47132-app-section-group-47
-# validation-key: 9b5b56bfd2-main-section-group-45
-
-# validation-key: b179ff4e4c-page-grid-content-67
-
-# validation-key: 3d1c5684fa-view-grid-content-69
-# validation-key: 79031852e5-base-area-component-25
-
-# validation-key: 32bb43b9c2-ui-area-component-23
-# validation-key: 2427257c68-core-area-inner-89
-
-# validation-key: 9e81bdf96f-site-area-inner-91
-# validation-key: fcc4021d8e-base-box-group-43
-
-# validation-key: 0858d39065-view-layout-content-69
-# validation-key: 52debcbfa5-site-flex-content-91
-
-# validation-key: f22c971eb3-main-layout-outer-45
-
-# validation-key: 2975d8ff5d-base-flex-item-25
-
-# validation-key: 00d610c467-web-layout-inner-21
-
-# validation-key: b63afaeaea-page-flex-element-49
-
-# validation-key: dc4b88f161-ui-container-inner-23
-
-# validation-key: 70eae6ddfb-ui-area-item-23
+# Last updated: 2024-07-10
