@@ -1,5 +1,0 @@
-User-agent: *
-
-Disallow: /frames/
-
-Sitemap: https://veck-io.github.io/sitemap.xml

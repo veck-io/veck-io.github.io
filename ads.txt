@@ -1,6 +1,0 @@
-# Updated automatically
-google.com, pub-7305083056611385, DIRECT, f08c47fec0942fa0
-rubiconproject.com, 463525, DIRECT
-pubmatic.com, 619745, DIRECT
-
-# Last updated: 2024-07-10
